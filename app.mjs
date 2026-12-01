@@ -1,6 +1,7 @@
 import { ask, candidatesFor, declare, grade, groups, isCleared, startGame } from './game.mjs';
 
 const get = id => document.getElementById(id);
+const category = get('question-category');
 const question = get('question');
 const search = get('search');
 const roster = get('candidates');
@@ -53,22 +54,32 @@ function renderSlots() {
   get('slots').replaceChildren(...buttons);
 }
 
-function renderQuestions() {
+function availableQuestions() {
   const used = new Set(game.history.map(entry => entry.question.id));
-  const choice = new Option('質問を選択…', '', true, true);
+  return game.questions.filter(item => !used.has(item.id));
+}
+
+function renderQuestionOptions(available) {
+  const placeholder = available.length ? '質問を選択…' : 'すべての質問を使用済み';
+  const choice = new Option(placeholder, '', true, true);
   choice.disabled = true;
-  question.replaceChildren(choice);
-  for (const [field, label] of groups) {
-    const available = game.questions.filter(item => item.field === field && !used.has(item.id));
-    if (!available.length) continue;
-    const group = element('optgroup');
-    group.label = label;
-    group.append(...available.map(item => new Option(item.text, item.id)));
-    question.append(group);
-  }
-  question.disabled = isCleared(game) || used.size === game.questions.length;
-  if (used.size === game.questions.length) choice.textContent = 'すべての質問を使用済み';
+  const options = available
+    .filter(item => item.field === category.value)
+    .map(item => new Option(item.text, item.id));
+  question.replaceChildren(choice, ...options);
+  question.disabled = category.disabled;
   get('ask').disabled = true;
+}
+
+function renderQuestions(previousCategory = category.value) {
+  const available = availableQuestions();
+  const fields = new Set(available.map(item => item.field));
+  const options = groups.filter(([field]) => fields.has(field))
+    .map(([field, label]) => new Option(label, field));
+  category.replaceChildren(...(options.length ? options : [new Option('質問カテゴリなし', '')]));
+  if (fields.has(previousCategory)) category.value = previousCategory;
+  category.disabled = isCleared(game) || !options.length;
+  renderQuestionOptions(available);
 }
 
 function renderHistory() {
@@ -163,24 +174,32 @@ function announce(message, kind = '') {
 function reset() {
   game = startGame(students);
   chooseSlot(0);
-  renderQuestions();
+  renderQuestions('');
   renderHistory();
   renderScore();
   announce('新しいゲームを始めました。');
 }
 
+category.addEventListener('change', () => renderQuestionOptions(availableQuestions()));
 question.addEventListener('change', () => { get('ask').disabled = !question.value; });
 get('ask-form').addEventListener('submit', event => {
   event.preventDefault();
   const entry = ask(game, question.value);
   if (!entry) return;
+  const previousCategory = category.value;
   renderQuestions();
   renderHistory();
   renderScore();
   renderSlots();
   renderRoster();
   roster.scrollTop = 0;
-  get('question').focus();
+  if (category.disabled) {
+    get('history').closest('.history').focus();
+  } else if (category.value !== previousCategory) {
+    category.focus();
+  } else {
+    question.focus();
+  }
   const answers = entry.answers.map((answer, index) => `お題${index + 1}は${answer ? 'YES' : 'NO'}`);
   announce(`${entry.question.text} ${answers.join('、')}。`);
 });

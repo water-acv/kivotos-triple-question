@@ -42,9 +42,13 @@
         <section class="panel questions" aria-labelledby="question-title">
           <div class="panel-head"><h2 id="question-title">質問する</h2></div>
           <form id="ask-form">
+            <div class="category-field">
+              <label for="question-category">質問カテゴリ</label>
+              <select id="question-category" disabled></select>
+            </div>
             <label for="question">質問を選ぶ</label>
             <div class="ask-row">
-              <select id="question" required></select>
+              <select id="question" required disabled></select>
               <button type="submit" class="primary" id="ask" disabled>聞く</button>
             </div>
           </form>

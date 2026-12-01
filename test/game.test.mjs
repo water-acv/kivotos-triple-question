@@ -15,7 +15,7 @@ const gameWithFirstThree = () => startGame(sample, () => 0);
 const candidateIds = (game, index) => candidatesFor(game, index).map(student => student.id);
 
 test('質問は全学園と指定された全属性から重複なく生成する', () => {
-  const questions = createQuestions(sample);
+  const questions = createQuestions(sample).filter(({ field }) => ['school', 'role', 'attack', 'defense'].includes(field));
   assert.equal(questions.length, 13);
   assert.equal(new Set(questions.map(question => question.id)).size, 13);
   assert.deepEqual(questions.map(question => question.text), [
@@ -89,7 +89,10 @@ test('名簿の項目と属性は統一され、切り替え形態と複合装�
   assert.equal(new Set(roster.map(student => student.id)).size, roster.length);
   assert.equal(new Set(roster.map(student => student.name)).size, roster.length);
   for (const student of roster) {
-    assert.deepEqual(Object.keys(student).sort(), ['attack', 'defense', 'id', 'name', 'role', 'school']);
+    assert.deepEqual(Object.keys(student).sort(), [
+      'age', 'attack', 'birthMonth', 'club', 'defense', 'exCost', 'heightCm', 'id',
+      'name', 'position', 'rarity', 'role', 'school', 'terrain', 'weapon',
+    ]);
     assert.ok(Number.isInteger(student.id) && student.name && student.school);
     assert.ok(['STRIKER', 'SPECIAL'].includes(student.role));
     assert.ok(['爆発', '貫通', '神秘', '振動'].includes(student.attack));
@@ -97,6 +100,93 @@ test('名簿の項目と属性は統一され、切り替え形態と複合装�
   }
   for (const id of [10098, 10099, 10143, 10144]) assert.ok(roster.some(student => student.id === id));
   for (const id of [10134, 10135]) assert.equal(roster.find(student => student.id === id)?.defense, '特殊装甲');
+});
+
+test('追加された名簿データは表示用の文字列・数値・地形ランクに統一される', () => {
+  for (const student of roster) {
+    for (const field of ['weapon', 'position', 'club']) {
+      assert.ok(student[field] === null || (typeof student[field] === 'string' && student[field].trim()), student.name);
+    }
+    assert.ok(student.rarity === null || [1, 2, 3].includes(student.rarity), student.name);
+    assert.ok(student.exCost === null || (Number.isInteger(student.exCost) && student.exCost >= 0), student.name);
+    assert.ok(student.birthMonth === null || (Number.isInteger(student.birthMonth)
+      && student.birthMonth >= 1 && student.birthMonth <= 12), student.name);
+    for (const field of ['age', 'heightCm']) {
+      assert.ok(student[field] === null || (Number.isInteger(student[field]) && student[field] > 0), student.name);
+    }
+    assert.deepEqual(Object.keys(student.terrain).sort(), ['indoor', 'outdoor', 'street']);
+    assert.ok(Object.values(student.terrain).every(value => [null, 'D', 'C', 'B', 'A', 'S'].includes(value)), student.name);
+  }
+  assert.equal(roster.find(student => student.id === 10002)?.exCost, 4); // ハルナのLv.1
+  assert.equal(roster.find(student => student.id === 20060)?.exCost, 0); // イブキ（水着）
+});
+
+test('追加質問を名簿の実値から重複なく生成し、月・身長・地形の指定条件をそろえる', () => {
+  const questions = createQuestions(roster);
+  const valuesFor = field => questions.filter(question => question.field === field).map(question => question.value);
+  assert.equal(new Set(questions.map(question => question.id)).size, questions.length);
+  for (const field of ['weapon', 'position', 'rarity', 'exCost', 'club', 'age']) {
+    const expected = new Set(roster.map(student => student[field]).filter(value => value !== null));
+    assert.deepEqual(new Set(valuesFor(field)), expected);
+  }
+  assert.deepEqual(valuesFor('exCost'), [0, 1, 2, 3, 4, 5, 6, 7, 8, 10]);
+  assert.deepEqual(valuesFor('birthMonth'), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+  assert.deepEqual(valuesFor('heightCm'), [130, 140, 150, 160, 170, 180]);
+  for (const field of ['terrain.street', 'terrain.outdoor', 'terrain.indoor']) {
+    assert.deepEqual(valuesFor(field), ['S']);
+  }
+});
+
+test('新しい11カテゴリはそれぞれの枠で照合され、不明値は全カテゴリでNOとして候補に残る', () => {
+  const matches = {
+    weapon: 'AR', position: 'タンク', rarity: 3, exCost: 0, club: '無し',
+    birthMonth: 12, heightCm: 160, age: 16,
+    terrain: { street: 'S', outdoor: 'S', indoor: 'S' },
+  };
+  const mismatches = {
+    weapon: 'MG', position: 'アタッカー', rarity: 2, exCost: 4, club: '他のクラブ',
+    birthMonth: 4, heightCm: 159, age: 17,
+    terrain: { street: 'A', outdoor: 'B', indoor: 'D' },
+  };
+  const unknown = {
+    weapon: '', position: ' ', rarity: null, exCost: null, club: null,
+    birthMonth: null, heightCm: null, age: null, terrain: { street: null, outdoor: null },
+  };
+  const students = [
+    { ...sample[0], ...matches },
+    { ...sample[1], ...mismatches },
+    { ...sample[2], ...unknown },
+    { ...sample[3], ...matches, heightCm: 181 },
+    { ...sample[4], terrain: null },
+  ];
+  const checks = [
+    ['weapon:AR', '武器種はARですか？'],
+    ['position:タンク', 'ポジションはタンクですか？'],
+    ['rarity:3', '★3ですか？'],
+    ['exCost:0', 'EXコストは0ですか？'],
+    ['club:無し', '所属クラブは無しですか？'],
+    ['birthMonth:12', '誕生月は12月ですか？'],
+    ['heightCm:160', '身長は160cm以上ですか？'],
+    ['age:16', '年齢は16歳ですか？'],
+    ['terrain.street:S', '市街地適性はSですか？'],
+    ['terrain.outdoor:S', '屋外適性はSですか？'],
+    ['terrain.indoor:S', 'フィールド適性はSですか？'],
+  ];
+
+  for (const [id, text] of checks) {
+    const game = startGame(students, () => 0);
+    const entry = ask(game, id);
+    assert.equal(entry?.question.text, text, id);
+    assert.deepEqual(entry.answers, [true, false, false], id);
+    assert.deepEqual([0, 1, 2].map(index => candidateIds(game, index)), [[1, 4], [2, 3, 5], [2, 3, 5]], id);
+    assert.equal(ask(game, id), null, id);
+  }
+
+  const game = startGame(students, () => 0);
+  assert.deepEqual(ask(game, 'heightCm:150').answers, [true, true, false]);
+  assert.deepEqual(candidateIds(game, 2), [3, 5]);
+  assert.deepEqual(ask(game, 'weapon:AR').answers, [true, false, false]);
+  assert.deepEqual([0, 1, 2].map(index => candidateIds(game, index)), [[1, 4], [2], [3, 5]]);
 });
 
 test('名簿全員にローカルWebPアイコンがあり、全体の容量は3 MB以内', () => {

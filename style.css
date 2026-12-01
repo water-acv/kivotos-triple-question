@@ -59,6 +59,7 @@ main { padding-block: 24px 20px; }
 .count { background: var(--pale); color: #145776; border-radius: 4px; padding: 4px 8px; font-size: .77rem; font-weight: 800; }
 #ask-form, .roster-controls { padding: 13px 14px; }
 label { display: block; color: var(--muted); font-size: .8rem; font-weight: 700; margin-bottom: 5px; }
+.category-field { margin-bottom: 9px; }
 .ask-row { display: flex; gap: 7px; }
 select, input { background: #fff; border: 1px solid #a8bfcd; border-radius: 4px; min-width: 0; min-height: 44px; padding: 6px 9px; width: 100%; font-size: .9rem; }
 .primary { background: var(--blue); color: #fff; border: 1px solid var(--blue); border-radius: 4px; font-weight: 800; padding-inline: 15px; white-space: nowrap; }

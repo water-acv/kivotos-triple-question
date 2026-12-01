@@ -5,7 +5,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "便利屋68",
+    "birthMonth": 3,
+    "heightCm": 160,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10001,
@@ -13,7 +26,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "特異現象捜査部",
+    "birthMonth": 5,
+    "heightCm": 167,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10002,
@@ -21,7 +47,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "美食研究会",
+    "birthMonth": 3,
+    "heightCm": 163,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10003,
@@ -29,7 +68,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "補習授業部",
+    "birthMonth": 11,
+    "heightCm": 158,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10004,
@@ -37,7 +89,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 7,
+    "club": "風紀委員会",
+    "birthMonth": 2,
+    "heightCm": 142,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "C",
+      "indoor": "C"
+    }
   },
   {
     "id": 10005,
@@ -45,7 +110,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "対策委員会",
+    "birthMonth": 1,
+    "heightCm": 145,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10006,
@@ -53,7 +131,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "風紀委員会",
+    "birthMonth": 11,
+    "heightCm": 157,
+    "age": 16,
+    "terrain": {
+      "street": "C",
+      "outdoor": "C",
+      "indoor": "S"
+    }
   },
   {
     "id": 10007,
@@ -61,7 +152,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "ヴェリタス",
+    "birthMonth": 8,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "S",
+      "indoor": "C"
+    }
   },
   {
     "id": 10008,
@@ -69,7 +173,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 8,
+    "heightCm": 146,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10009,
@@ -77,7 +194,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "美食研究会",
+    "birthMonth": 5,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10010,
@@ -85,7 +215,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "対策委員会",
+    "birthMonth": 5,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10011,
@@ -93,7 +236,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "梅花園",
+    "birthMonth": 2,
+    "heightCm": 174,
+    "age": null,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10012,
@@ -101,7 +257,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "トレーニング部",
+    "birthMonth": 8,
+    "heightCm": 167,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10013,
@@ -109,7 +278,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "正義実現委員会",
+    "birthMonth": 6,
+    "heightCm": 162,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10014,
@@ -117,7 +299,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "忍術研究部",
+    "birthMonth": 12,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10015,
@@ -125,7 +320,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "RG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "ゲーム開発部",
+    "birthMonth": 3,
+    "heightCm": 152,
+    "age": null,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10016,
@@ -133,7 +341,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "ゲーム開発部",
+    "birthMonth": 12,
+    "heightCm": 143,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10017,
@@ -141,7 +362,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 7,
+    "club": "レッドウィンター事務局",
+    "birthMonth": 10,
+    "heightCm": 128,
+    "age": null,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10018,
@@ -149,7 +383,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "GL",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ゲーム開発部",
+    "birthMonth": 8,
+    "heightCm": 150,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10019,
@@ -157,7 +404,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "補習授業部",
+    "birthMonth": 12,
+    "heightCm": 149,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10020,
@@ -165,7 +425,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "補習授業部",
+    "birthMonth": 4,
+    "heightCm": 148,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10021,
@@ -173,7 +446,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "補習授業部",
+    "birthMonth": 12,
+    "heightCm": 149,
+    "age": 16,
+    "terrain": {
+      "street": "C",
+      "outdoor": "C",
+      "indoor": "S"
+    }
   },
   {
     "id": 10022,
@@ -181,7 +467,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "風紀委員会",
+    "birthMonth": 2,
+    "heightCm": 142,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10023,
@@ -189,7 +488,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "風紀委員会",
+    "birthMonth": 11,
+    "heightCm": 157,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10024,
@@ -197,7 +509,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "対策委員会",
+    "birthMonth": 5,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10025,
@@ -205,7 +530,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "梅花園",
+    "birthMonth": 2,
+    "heightCm": null,
+    "age": null,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10026,
@@ -213,7 +551,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 8,
+    "heightCm": 146,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10027,
@@ -221,7 +572,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 7,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 2,
+    "heightCm": 170,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10028,
@@ -229,7 +593,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 3,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10029,
@@ -237,7 +614,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "放課後スイーツ部",
+    "birthMonth": 12,
+    "heightCm": 152,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10030,
@@ -245,7 +635,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "風紀委員会",
+    "birthMonth": 8,
+    "heightCm": 159,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10031,
@@ -253,7 +656,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "便利屋68",
+    "birthMonth": 3,
+    "heightCm": 160,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10032,
@@ -261,7 +677,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "便利屋68",
+    "birthMonth": 7,
+    "heightCm": 144,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10033,
@@ -269,7 +698,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "無し",
+    "birthMonth": 4,
+    "heightCm": 161,
+    "age": 18,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10034,
@@ -277,7 +719,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "修行部",
+    "birthMonth": 3,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10035,
@@ -285,7 +740,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "図書委員会",
+    "birthMonth": 4,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10036,
@@ -293,7 +761,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "シスターフッド",
+    "birthMonth": 5,
+    "heightCm": 166,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10037,
@@ -301,7 +782,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "レッドウィンター事務局",
+    "birthMonth": 11,
+    "heightCm": 166,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10038,
@@ -309,7 +803,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "RABBIT小隊",
+    "birthMonth": 1,
+    "heightCm": 156,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10039,
@@ -317,7 +824,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "RABBIT小隊",
+    "birthMonth": 7,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10040,
@@ -325,7 +845,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "忍術研究部",
+    "birthMonth": 4,
+    "heightCm": 180,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10041,
@@ -333,7 +866,20 @@
     "school": "アリウス",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "RL",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "アリウススクワッド",
+    "birthMonth": 1,
+    "heightCm": 163,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10042,
@@ -341,7 +887,20 @@
     "school": "アリウス",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "アリウススクワッド",
+    "birthMonth": 1,
+    "heightCm": 158,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10043,
@@ -349,7 +908,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "無し",
+    "birthMonth": 4,
+    "heightCm": 161,
+    "age": 18,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10044,
@@ -357,7 +929,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "対策委員会",
+    "birthMonth": 9,
+    "heightCm": 160,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10045,
@@ -365,7 +950,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "対策委員会",
+    "birthMonth": 1,
+    "heightCm": 145,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 10046,
@@ -373,7 +971,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "忍術研究部",
+    "birthMonth": 12,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10047,
@@ -381,7 +992,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "GL",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "陰陽部",
+    "birthMonth": 7,
+    "heightCm": 159,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10048,
@@ -389,7 +1013,20 @@
     "school": "アリウス",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "アリウススクワッド",
+    "birthMonth": 9,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10049,
@@ -397,7 +1034,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "放課後スイーツ部",
+    "birthMonth": 8,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10050,
@@ -405,7 +1055,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "梅花園",
+    "birthMonth": 6,
+    "heightCm": 139,
+    "age": 11,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10051,
@@ -413,7 +1076,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "エンジニア部",
+    "birthMonth": 11,
+    "heightCm": 162,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10052,
@@ -421,7 +1097,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "セミナー",
+    "birthMonth": 4,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10053,
@@ -429,7 +1118,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "セミナー",
+    "birthMonth": 3,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10054,
@@ -437,7 +1139,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "シスターフッド",
+    "birthMonth": 9,
+    "heightCm": 151,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10055,
@@ -445,7 +1160,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "GL",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "227号特別クラス",
+    "birthMonth": 1,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10056,
@@ -453,7 +1181,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "救護騎士団",
+    "birthMonth": 1,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10057,
@@ -461,7 +1202,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "美食研究会",
+    "birthMonth": 3,
+    "heightCm": 163,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10058,
@@ -469,7 +1223,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "救護騎士団",
+    "birthMonth": 11,
+    "heightCm": 168,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10059,
@@ -477,7 +1244,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "ティーパーティー",
+    "birthMonth": 5,
+    "heightCm": 157,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "A",
+      "indoor": "S"
+    }
   },
   {
     "id": 10060,
@@ -485,7 +1265,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "FT",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "温泉開発部",
+    "birthMonth": 4,
+    "heightCm": 164,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10061,
@@ -493,7 +1286,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "シスターフッド",
+    "birthMonth": 10,
+    "heightCm": 160,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10062,
@@ -501,7 +1307,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 8,
+    "heightCm": 165,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10063,
@@ -509,7 +1328,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "セミナー",
+    "birthMonth": 2,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10064,
@@ -517,7 +1349,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "便利屋68",
+    "birthMonth": 3,
+    "heightCm": 157,
+    "age": 18,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10065,
@@ -525,7 +1370,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "陰陽部",
+    "birthMonth": 10,
+    "heightCm": 173,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10066,
@@ -533,7 +1391,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "RG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ゲーム開発部",
+    "birthMonth": 3,
+    "heightCm": 152,
+    "age": null,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10067,
@@ -541,7 +1412,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 8,
+    "heightCm": 165,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10068,
@@ -549,7 +1433,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "トリニティ自警団",
+    "birthMonth": 5,
+    "heightCm": 153,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10069,
@@ -557,7 +1454,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "玄武商会",
+    "birthMonth": 3,
+    "heightCm": 168,
+    "age": 17,
+    "terrain": {
+      "street": "C",
+      "outdoor": "C",
+      "indoor": "S"
+    }
   },
   {
     "id": 10070,
@@ -565,7 +1475,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "玄龍門",
+    "birthMonth": 9,
+    "heightCm": 166,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10071,
@@ -573,7 +1496,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "RABBIT小隊",
+    "birthMonth": 1,
+    "heightCm": 156,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10072,
@@ -581,7 +1517,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "RABBIT小隊",
+    "birthMonth": 4,
+    "heightCm": 161,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10073,
@@ -589,7 +1538,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "図書委員会",
+    "birthMonth": 4,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10074,
@@ -597,7 +1559,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "補習授業部",
+    "birthMonth": 1,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 10075,
@@ -605,7 +1580,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "知識解放戦線",
+    "birthMonth": 12,
+    "heightCm": 137,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10076,
@@ -613,7 +1601,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "エンジニア部",
+    "birthMonth": 12,
+    "heightCm": 151,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10077,
@@ -621,7 +1622,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "正義実現委員会",
+    "birthMonth": 11,
+    "heightCm": 163,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10078,
@@ -629,7 +1643,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "温泉開発部",
+    "birthMonth": 5,
+    "heightCm": 148,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10079,
@@ -637,7 +1664,20 @@
     "school": "常盤台中学",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "無し",
+    "birthMonth": 5,
+    "heightCm": 161,
+    "age": 14,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10080,
@@ -645,7 +1685,20 @@
     "school": "常盤台中学",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "無し",
+    "birthMonth": null,
+    "heightCm": null,
+    "age": 14,
+    "terrain": {
+      "street": "S",
+      "outdoor": "C",
+      "indoor": "C"
+    }
   },
   {
     "id": 10081,
@@ -653,7 +1706,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 7,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 6,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10082,
@@ -661,7 +1727,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 7,
+    "heightCm": 157,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10083,
@@ -669,7 +1748,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 8,
+    "heightCm": 160,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10084,
@@ -677,7 +1769,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "ヴェリタス",
+    "birthMonth": 1,
+    "heightCm": 158,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10085,
@@ -685,7 +1790,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "ヴェリタス",
+    "birthMonth": 4,
+    "heightCm": 153,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10086,
@@ -693,7 +1811,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "風紀委員会",
+    "birthMonth": 2,
+    "heightCm": 142,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "A",
+      "indoor": "S"
+    }
   },
   {
     "id": 10087,
@@ -701,7 +1832,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "風紀委員会",
+    "birthMonth": 12,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10088,
@@ -709,7 +1853,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "便利屋68",
+    "birthMonth": 3,
+    "heightCm": 157,
+    "age": 18,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10089,
@@ -717,7 +1874,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "便利屋68",
+    "birthMonth": 3,
+    "heightCm": 160,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10090,
@@ -725,7 +1895,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "お祭り運営委員会",
+    "birthMonth": 7,
+    "heightCm": 165,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10091,
@@ -733,7 +1916,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "放課後スイーツ部",
+    "birthMonth": 8,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10092,
@@ -741,7 +1937,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 10,
+    "club": "放課後スイーツ部",
+    "birthMonth": 8,
+    "heightCm": 146,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10093,
@@ -749,7 +1958,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "キラキラ部",
+    "birthMonth": 2,
+    "heightCm": 159,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10094,
@@ -757,7 +1979,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ゲーム開発部",
+    "birthMonth": 12,
+    "heightCm": 143,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10095,
@@ -765,7 +2000,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "ゲーム開発部",
+    "birthMonth": 12,
+    "heightCm": 143,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10096,
@@ -773,7 +2021,20 @@
     "school": "ヴァルキューレ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "公安局",
+    "birthMonth": 9,
+    "heightCm": 166,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10097,
@@ -781,7 +2042,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "RABBIT小隊",
+    "birthMonth": 9,
+    "heightCm": 163,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10098,
@@ -789,7 +2063,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "対策委員会",
+    "birthMonth": 1,
+    "heightCm": 145,
+    "age": 17,
+    "terrain": {
+      "street": "A",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10099,
@@ -797,7 +2084,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "対策委員会",
+    "birthMonth": 1,
+    "heightCm": 145,
+    "age": 17,
+    "terrain": {
+      "street": "A",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10100,
@@ -805,7 +2105,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "アビドス生徒会",
+    "birthMonth": 5,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "A"
+    }
   },
   {
     "id": 10101,
@@ -813,7 +2126,20 @@
     "school": "アリウス",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 7,
+    "club": "アリウススクワッド",
+    "birthMonth": 9,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10102,
@@ -821,7 +2147,20 @@
     "school": "アリウス",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "アリウススクワッド",
+    "birthMonth": 1,
+    "heightCm": 155,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10103,
@@ -829,7 +2168,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "レッドウィンター事務局",
+    "birthMonth": 11,
+    "heightCm": 166,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10104,
@@ -837,7 +2189,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "玄武商会",
+    "birthMonth": 3,
+    "heightCm": 169,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10105,
@@ -845,7 +2210,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "シスターフッド",
+    "birthMonth": 9,
+    "heightCm": 151,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10106,
@@ -853,7 +2231,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "シスターフッド",
+    "birthMonth": 10,
+    "heightCm": 160,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10107,
@@ -861,7 +2252,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 9,
+    "heightCm": 167,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10108,
@@ -869,7 +2273,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "セミナー",
+    "birthMonth": 3,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10109,
@@ -877,7 +2294,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "セミナー",
+    "birthMonth": 4,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10110,
@@ -885,7 +2315,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "ティーパーティー",
+    "birthMonth": 9,
+    "heightCm": 149,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10111,
@@ -893,7 +2336,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 1,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 8,
+    "heightCm": 146,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 10112,
@@ -901,7 +2357,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 3,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10113,
@@ -909,7 +2378,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "GL",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "救急医学部",
+    "birthMonth": 4,
+    "heightCm": 155,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10114,
@@ -917,7 +2399,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "給食部",
+    "birthMonth": 10,
+    "heightCm": 170,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10115,
@@ -925,7 +2420,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "RL",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "トレーニング部",
+    "birthMonth": 8,
+    "heightCm": 159,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10116,
@@ -933,7 +2441,20 @@
     "school": "アリウス",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "アリウススクワッド",
+    "birthMonth": 9,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10117,
@@ -941,7 +2462,20 @@
     "school": "ハイランダー",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "CCC",
+    "birthMonth": 6,
+    "heightCm": 147,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10118,
@@ -949,7 +2483,20 @@
     "school": "ハイランダー",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "CCC",
+    "birthMonth": 6,
+    "heightCm": 147,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10119,
@@ -957,7 +2504,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 12,
+    "heightCm": 161,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10120,
@@ -965,7 +2525,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "放課後スイーツ部",
+    "birthMonth": 12,
+    "heightCm": 152,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10121,
@@ -973,7 +2546,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 6,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10122,
@@ -981,7 +2567,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ティーパーティー",
+    "birthMonth": 5,
+    "heightCm": 157,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 10123,
@@ -989,7 +2588,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "ティーパーティー",
+    "birthMonth": 9,
+    "heightCm": 149,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10124,
@@ -997,7 +2609,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "正義実現委員会",
+    "birthMonth": 12,
+    "heightCm": 179,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10125,
@@ -1005,7 +2630,20 @@
     "school": "ワイルドハント",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "オカルト研究会（第4寮404号室）",
+    "birthMonth": 10,
+    "heightCm": 158,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10126,
@@ -1013,7 +2651,20 @@
     "school": "ワイルドハント",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "オカルト研究会（第4寮404号室）",
+    "birthMonth": 11,
+    "heightCm": 144,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 10127,
@@ -1021,7 +2672,20 @@
     "school": "ワイルドハント",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "特殊交易部（第5寮402号室）",
+    "birthMonth": 8,
+    "heightCm": 155,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10128,
@@ -1029,7 +2693,20 @@
     "school": "ワイルドハント",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "特殊交易部（第5寮402号室）",
+    "birthMonth": 9,
+    "heightCm": 173,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10129,
@@ -1037,7 +2714,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "トリニティ自警団",
+    "birthMonth": 8,
+    "heightCm": 162,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10130,
@@ -1045,7 +2735,20 @@
     "school": "アリウス",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ニコメディアトゥループ",
+    "birthMonth": 3,
+    "heightCm": 166,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10131,
@@ -1053,7 +2756,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "出版部",
+    "birthMonth": 6,
+    "heightCm": 148,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10132,
@@ -1061,7 +2777,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "忍術研究部",
+    "birthMonth": 4,
+    "heightCm": 180,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10133,
@@ -1069,7 +2798,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "セミナー",
+    "birthMonth": 6,
+    "heightCm": 171,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10134,
@@ -1077,7 +2819,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ゲーム開発部",
+    "birthMonth": 3,
+    "heightCm": 152,
+    "age": null,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 10135,
@@ -1085,7 +2840,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "RG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "特異現象捜査部",
+    "birthMonth": 3,
+    "heightCm": 152,
+    "age": null,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 10136,
@@ -1093,7 +2861,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "特異現象捜査部",
+    "birthMonth": 5,
+    "heightCm": 167,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10137,
@@ -1101,7 +2882,20 @@
     "school": "ヴァルキューレ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "公安局",
+    "birthMonth": 8,
+    "heightCm": 165,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10138,
@@ -1109,7 +2903,20 @@
     "school": "ワイルドハント",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "オカルト研究会（第4寮404号室）",
+    "birthMonth": 9,
+    "heightCm": 152,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10139,
@@ -1117,7 +2924,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "FOX小隊",
+    "birthMonth": 2,
+    "heightCm": 160,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10140,
@@ -1125,7 +2945,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "FOX小隊",
+    "birthMonth": 9,
+    "heightCm": 151,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10141,
@@ -1133,7 +2966,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "便利屋68",
+    "birthMonth": 5,
+    "heightCm": 157,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10142,
@@ -1141,7 +2987,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 12,
+    "heightCm": 161,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 10143,
@@ -1149,7 +3008,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "梅花園",
+    "birthMonth": 2,
+    "heightCm": 174,
+    "age": null,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10144,
@@ -1157,7 +3029,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "梅花園",
+    "birthMonth": 2,
+    "heightCm": null,
+    "age": null,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 10145,
@@ -1165,7 +3050,20 @@
     "school": "山海経",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "SMG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "玄龍門",
+    "birthMonth": 2,
+    "heightCm": 142,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10146,
@@ -1173,7 +3071,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 3,
+    "heightCm": 169,
+    "age": 18,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10147,
@@ -1181,7 +3092,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "HG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 4,
+    "heightCm": 172,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 10148,
@@ -1189,7 +3113,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 11,
+    "heightCm": 151,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 10149,
@@ -1197,7 +3134,20 @@
     "school": "オデュッセイア",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "ダイビング部",
+    "birthMonth": 6,
+    "heightCm": 165,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10150,
@@ -1205,7 +3155,20 @@
     "school": "オデュッセイア",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "ダイビング部",
+    "birthMonth": 10,
+    "heightCm": 171,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10151,
@@ -1213,7 +3176,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "183号特別クラス",
+    "birthMonth": 3,
+    "heightCm": 165,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10152,
@@ -1221,7 +3197,20 @@
     "school": "ワイルドハント",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "オカルト研究会（第4寮404号室）",
+    "birthMonth": 3,
+    "heightCm": 162,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 10153,
@@ -1229,7 +3218,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "補習授業部",
+    "birthMonth": 11,
+    "heightCm": 158,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 10154,
@@ -1237,7 +3239,20 @@
     "school": "ワイルドハント",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "芸術評議会",
+    "birthMonth": 6,
+    "heightCm": 163,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 13000,
@@ -1245,7 +3260,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 2,
+    "exCost": 2,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 4,
+    "heightCm": 164,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 13001,
@@ -1253,7 +3281,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "GL",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "陰陽部",
+    "birthMonth": 7,
+    "heightCm": 159,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 13002,
@@ -1261,7 +3302,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "美食研究会",
+    "birthMonth": 12,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 13003,
@@ -1269,7 +3323,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 5,
+    "club": "正義実現委員会",
+    "birthMonth": 12,
+    "heightCm": 179,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "A",
+      "indoor": "B"
+    }
   },
   {
     "id": 13004,
@@ -1277,7 +3344,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 5,
+    "club": "対策委員会",
+    "birthMonth": 9,
+    "heightCm": 160,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 13005,
@@ -1285,7 +3365,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 2,
+    "exCost": 6,
+    "club": "便利屋68",
+    "birthMonth": 3,
+    "heightCm": 157,
+    "age": 18,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 13006,
@@ -1293,7 +3386,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "便利屋68",
+    "birthMonth": 7,
+    "heightCm": 144,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 13007,
@@ -1301,7 +3407,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 5,
+    "club": "美食研究会",
+    "birthMonth": 12,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "A",
+      "indoor": "B"
+    }
   },
   {
     "id": 13008,
@@ -1309,7 +3428,20 @@
     "school": "アビドス",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 2,
+    "club": "対策委員会",
+    "birthMonth": 6,
+    "heightCm": 153,
+    "age": 15,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 13009,
@@ -1317,7 +3449,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "修行部",
+    "birthMonth": 2,
+    "heightCm": 162,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 13010,
@@ -1325,7 +3470,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "タンク",
+    "rarity": 2,
+    "exCost": 3,
+    "club": "セミナー",
+    "birthMonth": 3,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "A"
+    }
   },
   {
     "id": 13011,
@@ -1333,7 +3491,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 3,
+    "club": "ゲーム開発部",
+    "birthMonth": 12,
+    "heightCm": 143,
+    "age": 15,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 13012,
@@ -1341,7 +3512,20 @@
     "school": "ヴァルキューレ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 2,
+    "exCost": 3,
+    "club": "生活安全局",
+    "birthMonth": 10,
+    "heightCm": 161,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "A",
+      "indoor": "A"
+    }
   },
   {
     "id": 13013,
@@ -1349,7 +3533,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "RL",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "知識解放戦線",
+    "birthMonth": 8,
+    "heightCm": 135,
+    "age": 15,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 13014,
@@ -1357,7 +3554,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 3,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 7,
+    "heightCm": 157,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "C"
+    }
   },
   {
     "id": 16000,
@@ -1365,7 +3575,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "便利屋68",
+    "birthMonth": 5,
+    "heightCm": 157,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "B",
+      "indoor": "A"
+    }
   },
   {
     "id": 16001,
@@ -1373,7 +3596,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 2,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 3,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 16002,
@@ -1381,7 +3617,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "エンジニア部",
+    "birthMonth": 12,
+    "heightCm": 151,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 16003,
@@ -1389,7 +3638,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "トリニティ自警団",
+    "birthMonth": 8,
+    "heightCm": 162,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 16004,
@@ -1397,7 +3659,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "お祭り運営委員会",
+    "birthMonth": 11,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "C"
+    }
   },
   {
     "id": 16005,
@@ -1405,7 +3680,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "正義実現委員会",
+    "birthMonth": 6,
+    "heightCm": 162,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "C",
+      "indoor": "A"
+    }
   },
   {
     "id": 16006,
@@ -1413,7 +3701,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "美食研究会",
+    "birthMonth": 5,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "A",
+      "indoor": "C"
+    }
   },
   {
     "id": 16007,
@@ -1421,7 +3722,20 @@
     "school": "レッドウィンター",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "レッドウィンター事務局",
+    "birthMonth": 11,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "C",
+      "outdoor": "B",
+      "indoor": "A"
+    }
   },
   {
     "id": 16008,
@@ -1429,7 +3743,20 @@
     "school": "ヴァルキューレ",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "生活安全局",
+    "birthMonth": 10,
+    "heightCm": 148,
+    "age": 15,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "C"
+    }
   },
   {
     "id": 16009,
@@ -1437,7 +3764,20 @@
     "school": "百鬼夜行",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 5,
+    "club": "忍術研究部",
+    "birthMonth": 2,
+    "heightCm": 153,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 16010,
@@ -1445,7 +3785,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MT",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 7,
+    "club": "エンジニア部",
+    "birthMonth": 4,
+    "heightCm": 154,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "C",
+      "indoor": "A"
+    }
   },
   {
     "id": 16011,
@@ -1453,7 +3806,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "正義実現委員会",
+    "birthMonth": 12,
+    "heightCm": 179,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "C",
+      "indoor": "A"
+    }
   },
   {
     "id": 16012,
@@ -1461,7 +3827,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 2,
+    "club": "美食研究会",
+    "birthMonth": 12,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 16013,
@@ -1469,7 +3848,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "補習授業部",
+    "birthMonth": 4,
+    "heightCm": 148,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 16014,
@@ -1477,7 +3869,20 @@
     "school": "ゲヘナ",
     "role": "STRIKER",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 4,
+    "heightCm": 128,
+    "age": 11,
+    "terrain": {
+      "street": "C",
+      "outdoor": "B",
+      "indoor": "A"
+    }
   },
   {
     "id": 16015,
@@ -1485,7 +3890,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 2,
+    "club": "放課後スイーツ部",
+    "birthMonth": 1,
+    "heightCm": 160,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 16016,
@@ -1493,7 +3911,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "救護騎士団",
+    "birthMonth": 11,
+    "heightCm": 168,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 16017,
@@ -1501,7 +3932,20 @@
     "school": "ハイランダー",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "タンク",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "貨物輸送管理部",
+    "birthMonth": 7,
+    "heightCm": 151,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "C",
+      "indoor": "A"
+    }
   },
   {
     "id": 16018,
@@ -1509,7 +3953,20 @@
     "school": "トリニティ",
     "role": "STRIKER",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "無し",
+    "birthMonth": 5,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "C"
+    }
   },
   {
     "id": 16019,
@@ -1517,7 +3974,20 @@
     "school": "ミレニアム",
     "role": "STRIKER",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 8,
+    "heightCm": 165,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "C"
+    }
   },
   {
     "id": 16020,
@@ -1525,7 +3995,20 @@
     "school": "SRT",
     "role": "STRIKER",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "FOX小隊",
+    "birthMonth": 5,
+    "heightCm": 150,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 20000,
@@ -1533,7 +4016,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MT",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "エンジニア部",
+    "birthMonth": 4,
+    "heightCm": 154,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 20001,
@@ -1541,7 +4037,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 2,
+    "heightCm": 170,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 20002,
@@ -1549,7 +4058,20 @@
     "school": "山海経",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "錬丹術研究会",
+    "birthMonth": 1,
+    "heightCm": 149,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20003,
@@ -1557,7 +4079,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "正義実現委員会",
+    "birthMonth": 6,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20004,
@@ -1565,7 +4100,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "正義実現委員会",
+    "birthMonth": 6,
+    "heightCm": 155,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20005,
@@ -1573,7 +4121,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "T.S",
+    "rarity": 3,
+    "exCost": 10,
+    "club": "補習授業部",
+    "birthMonth": 11,
+    "heightCm": 158,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20006,
@@ -1581,7 +4142,20 @@
     "school": "山海経",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "錬丹術研究会",
+    "birthMonth": 1,
+    "heightCm": 149,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 20007,
@@ -1589,7 +4163,20 @@
     "school": "その他",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "GL",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "無し",
+    "birthMonth": 8,
+    "heightCm": 158,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20008,
@@ -1597,7 +4184,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "風紀委員会",
+    "birthMonth": 12,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20009,
@@ -1605,7 +4205,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "T.S",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "レッドウィンター事務局",
+    "birthMonth": 10,
+    "heightCm": 128,
+    "age": null,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 20010,
@@ -1613,7 +4226,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "227号特別クラス",
+    "birthMonth": 2,
+    "heightCm": 147,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20011,
@@ -1621,7 +4247,20 @@
     "school": "アビドス",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "対策委員会",
+    "birthMonth": 6,
+    "heightCm": 153,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "C",
+      "indoor": "S"
+    }
   },
   {
     "id": 20012,
@@ -1629,7 +4268,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "GL",
+    "position": "T.S",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "救急医学部",
+    "birthMonth": 4,
+    "heightCm": 155,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20013,
@@ -1637,7 +4289,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "ヴェリタス",
+    "birthMonth": 4,
+    "heightCm": 160,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20014,
@@ -1645,7 +4310,20 @@
     "school": "SRT",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "RABBIT小隊",
+    "birthMonth": 4,
+    "heightCm": 161,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20015,
@@ -1653,7 +4331,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "修行部",
+    "birthMonth": 7,
+    "heightCm": 142,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20016,
@@ -1661,7 +4352,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "T.S",
+    "rarity": 3,
+    "exCost": 8,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 11,
+    "heightCm": 151,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20017,
@@ -1669,7 +4373,20 @@
     "school": "アリウス",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "アリウススクワッド",
+    "birthMonth": 1,
+    "heightCm": 155,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20018,
@@ -1677,7 +4394,20 @@
     "school": "SRT",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "RABBIT小隊",
+    "birthMonth": 9,
+    "heightCm": 163,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20019,
@@ -1685,7 +4415,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 4,
+    "heightCm": 164,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20020,
@@ -1693,7 +4436,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "特異現象捜査部",
+    "birthMonth": 12,
+    "heightCm": 162,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 20021,
@@ -1701,7 +4457,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "救護騎士団",
+    "birthMonth": 5,
+    "heightCm": 150,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20022,
@@ -1709,7 +4478,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "給食部",
+    "birthMonth": 4,
+    "heightCm": 159,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20023,
@@ -1717,7 +4499,20 @@
     "school": "ヴァルキューレ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "公安局",
+    "birthMonth": 9,
+    "heightCm": 166,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20024,
@@ -1725,7 +4520,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "ティーパーティー",
+    "birthMonth": 7,
+    "heightCm": 160,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20025,
@@ -1733,7 +4541,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "便利屋68",
+    "birthMonth": 5,
+    "heightCm": 157,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "S",
+      "indoor": "C"
+    }
   },
   {
     "id": 20026,
@@ -1741,7 +4562,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "工務部",
+    "birthMonth": 7,
+    "heightCm": 158,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20027,
@@ -1749,7 +4583,20 @@
     "school": "アビドス",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "対策委員会",
+    "birthMonth": 5,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20028,
@@ -1757,7 +4604,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "シスターフッド",
+    "birthMonth": 5,
+    "heightCm": 166,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 20029,
@@ -1765,7 +4625,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "修行部",
+    "birthMonth": 3,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20030,
@@ -1773,7 +4646,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "美食研究会",
+    "birthMonth": 3,
+    "heightCm": 163,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 20031,
@@ -1781,7 +4667,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "GL",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "227号特別クラス",
+    "birthMonth": 1,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20032,
@@ -1789,7 +4688,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "特異現象捜査部",
+    "birthMonth": 5,
+    "heightCm": 167,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 20033,
@@ -1797,7 +4709,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 3,
+    "heightCm": 169,
+    "age": 18,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20034,
@@ -1805,7 +4730,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "T.S",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "美食研究会",
+    "birthMonth": 12,
+    "heightCm": 167,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20035,
@@ -1813,7 +4751,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "修行部",
+    "birthMonth": 2,
+    "heightCm": 162,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 20036,
@@ -1821,7 +4772,20 @@
     "school": "アビドス",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "対策委員会",
+    "birthMonth": 6,
+    "heightCm": 153,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20037,
@@ -1829,7 +4793,20 @@
     "school": "ヴァルキューレ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "生活安全局",
+    "birthMonth": 10,
+    "heightCm": 148,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20038,
@@ -1837,7 +4814,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "レッドウィンター事務局",
+    "birthMonth": 11,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20039,
@@ -1845,7 +4835,20 @@
     "school": "山海経",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "SMG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "玄龍門",
+    "birthMonth": 2,
+    "heightCm": 142,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20040,
@@ -1853,7 +4856,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 4,
+    "heightCm": 172,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20041,
@@ -1861,7 +4877,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "セミナー",
+    "birthMonth": 6,
+    "heightCm": 171,
+    "age": 17,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20042,
@@ -1869,7 +4898,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ヴェリタス",
+    "birthMonth": 8,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 20043,
@@ -1877,7 +4919,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 5,
+    "club": "美食研究会",
+    "birthMonth": 5,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20044,
@@ -1885,7 +4940,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "トレーニング部",
+    "birthMonth": 8,
+    "heightCm": 167,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20045,
@@ -1893,7 +4961,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "お祭り運営委員会",
+    "birthMonth": 11,
+    "heightCm": 165,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "S",
+      "indoor": "B"
+    }
   },
   {
     "id": 20046,
@@ -1901,7 +4982,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "陰陽部",
+    "birthMonth": 1,
+    "heightCm": 166,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20047,
@@ -1909,7 +5003,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "百花繚乱紛争調停委員会",
+    "birthMonth": 8,
+    "heightCm": 160,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 20048,
@@ -1917,7 +5024,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "ティーパーティー",
+    "birthMonth": 7,
+    "heightCm": 160,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 20049,
@@ -1925,7 +5045,20 @@
     "school": "アリウス",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "RL",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "アリウススクワッド",
+    "birthMonth": 1,
+    "heightCm": 163,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20050,
@@ -1933,7 +5066,20 @@
     "school": "ワイルドハント",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "特殊交易部（第5寮402号室）",
+    "birthMonth": 3,
+    "heightCm": 140,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20051,
@@ -1941,7 +5087,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "トリニティ自警団",
+    "birthMonth": 5,
+    "heightCm": 153,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20052,
@@ -1949,7 +5108,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "出版部",
+    "birthMonth": 5,
+    "heightCm": 144,
+    "age": 17,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 20053,
@@ -1957,7 +5129,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "ヒーラー",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "忍術研究部",
+    "birthMonth": 2,
+    "heightCm": 153,
+    "age": 17,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20054,
@@ -1965,7 +5150,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "HG",
+    "position": "T.S",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "特異現象捜査部",
+    "birthMonth": 12,
+    "heightCm": 162,
+    "age": 17,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20055,
@@ -1973,7 +5171,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "GL",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "ゲーム開発部",
+    "birthMonth": 8,
+    "heightCm": 150,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20056,
@@ -1981,7 +5192,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "MG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "セミナー",
+    "birthMonth": 2,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "S",
+      "outdoor": "D",
+      "indoor": "B"
+    }
   },
   {
     "id": 20057,
@@ -1989,7 +5213,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 4,
+    "heightCm": 164,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 20058,
@@ -1997,7 +5234,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "キラキラ部",
+    "birthMonth": 2,
+    "heightCm": 166,
+    "age": 16,
+    "terrain": {
+      "street": "S",
+      "outdoor": "B",
+      "indoor": "D"
+    }
   },
   {
     "id": 20059,
@@ -2005,7 +5255,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "MG",
+    "position": "アタッカー",
+    "rarity": 3,
+    "exCost": 6,
+    "club": "便利屋68",
+    "birthMonth": 7,
+    "heightCm": 144,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "S",
+      "indoor": "D"
+    }
   },
   {
     "id": 20060,
@@ -2013,7 +5276,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 0,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 4,
+    "heightCm": 128,
+    "age": 11,
+    "terrain": {
+      "street": "S",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 20061,
@@ -2021,7 +5297,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "温泉開発部",
+    "birthMonth": 5,
+    "heightCm": 148,
+    "age": 16,
+    "terrain": {
+      "street": "D",
+      "outdoor": "B",
+      "indoor": "S"
+    }
   },
   {
     "id": 20062,
@@ -2029,7 +5318,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 3,
+    "club": "183号特別クラス",
+    "birthMonth": 2,
+    "heightCm": 165,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20063,
@@ -2037,7 +5339,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 4,
+    "club": "補習授業部",
+    "birthMonth": 12,
+    "heightCm": 149,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 20064,
@@ -2045,7 +5360,20 @@
     "school": "ワイルドハント",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 3,
+    "exCost": 2,
+    "club": "芸術評議会",
+    "birthMonth": 7,
+    "heightCm": 158,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "D",
+      "indoor": "S"
+    }
   },
   {
     "id": 23000,
@@ -2053,7 +5381,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SMG",
+    "position": "サポーター",
+    "rarity": 2,
+    "exCost": 5,
+    "club": "放課後スイーツ部",
+    "birthMonth": 1,
+    "heightCm": 160,
+    "age": 15,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 23001,
@@ -2061,7 +5402,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "ヒーラー",
+    "rarity": 2,
+    "exCost": 5,
+    "club": "給食部",
+    "birthMonth": 4,
+    "heightCm": 159,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "D"
+    }
   },
   {
     "id": 23002,
@@ -2069,7 +5423,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "ヒーラー",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "救護騎士団",
+    "birthMonth": 5,
+    "heightCm": 150,
+    "age": 15,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 23003,
@@ -2077,7 +5444,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "ヴェリタス",
+    "birthMonth": 4,
+    "heightCm": 153,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 23004,
@@ -2085,7 +5465,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "エンジニア部",
+    "birthMonth": 11,
+    "heightCm": 162,
+    "age": 17,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 23005,
@@ -2093,7 +5486,20 @@
     "school": "アビドス",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "ヒーラー",
+    "rarity": 2,
+    "exCost": 4,
+    "club": "対策委員会",
+    "birthMonth": 11,
+    "heightCm": 153,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "A",
+      "indoor": "A"
+    }
   },
   {
     "id": 23006,
@@ -2101,7 +5507,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 2,
+    "exCost": 3,
+    "club": "お祭り運営委員会",
+    "birthMonth": 7,
+    "heightCm": 153,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "A",
+      "indoor": "B"
+    }
   },
   {
     "id": 23007,
@@ -2109,7 +5528,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "ヒーラー",
+    "rarity": 2,
+    "exCost": 5,
+    "club": "補習授業部",
+    "birthMonth": 1,
+    "heightCm": 161,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "D",
+      "indoor": "A"
+    }
   },
   {
     "id": 23008,
@@ -2117,7 +5549,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 2,
+    "exCost": 2,
+    "club": "シスターフッド",
+    "birthMonth": 9,
+    "heightCm": 151,
+    "age": 15,
+    "terrain": {
+      "street": "D",
+      "outdoor": "A",
+      "indoor": "A"
+    }
   },
   {
     "id": 26000,
@@ -2125,7 +5570,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "ヒーラー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "風紀委員会",
+    "birthMonth": 8,
+    "heightCm": 159,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 26001,
@@ -2133,7 +5591,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "ヴェリタス",
+    "birthMonth": 1,
+    "heightCm": 158,
+    "age": 17,
+    "terrain": {
+      "street": "A",
+      "outdoor": "C",
+      "indoor": "B"
+    }
   },
   {
     "id": 26002,
@@ -2141,7 +5612,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "給食部",
+    "birthMonth": 10,
+    "heightCm": 170,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "B",
+      "indoor": "A"
+    }
   },
   {
     "id": 26003,
@@ -2149,7 +5633,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "ヒーラー",
+    "rarity": 1,
+    "exCost": 2,
+    "club": "救護騎士団",
+    "birthMonth": 1,
+    "heightCm": 156,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "C",
+      "indoor": "B"
+    }
   },
   {
     "id": 26004,
@@ -2157,7 +5654,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "図書委員会",
+    "birthMonth": 11,
+    "heightCm": 157,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "A",
+      "indoor": "B"
+    }
   },
   {
     "id": 26005,
@@ -2165,7 +5675,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "放課後スイーツ部",
+    "birthMonth": 8,
+    "heightCm": 146,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 26006,
@@ -2173,7 +5696,20 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SMG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "227号特別クラス",
+    "birthMonth": 2,
+    "heightCm": 147,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 26007,
@@ -2181,7 +5717,20 @@
     "school": "アビドス",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "HG",
+    "position": "T.S",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "対策委員会",
+    "birthMonth": 11,
+    "heightCm": 153,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "A",
+      "indoor": "B"
+    }
   },
   {
     "id": 26008,
@@ -2189,7 +5738,20 @@
     "school": "百鬼夜行",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 3,
+    "club": "お祭り運営委員会",
+    "birthMonth": 7,
+    "heightCm": 153,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 26009,
@@ -2197,7 +5759,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "弾力装甲"
+    "defense": "弾力装甲",
+    "weapon": "GL",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 5,
+    "club": "ゲーム開発部",
+    "birthMonth": 8,
+    "heightCm": 150,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "C",
+      "indoor": "A"
+    }
   },
   {
     "id": 26010,
@@ -2205,7 +5780,20 @@
     "school": "SRT",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "軽装備"
+    "defense": "軽装備",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 5,
+    "club": "RABBIT小隊",
+    "birthMonth": 7,
+    "heightCm": 149,
+    "age": 15,
+    "terrain": {
+      "street": "C",
+      "outdoor": "B",
+      "indoor": "A"
+    }
   },
   {
     "id": 26011,
@@ -2213,7 +5801,20 @@
     "school": "柵川中学",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "無し",
+    "birthMonth": null,
+    "heightCm": 160,
+    "age": 12,
+    "terrain": {
+      "street": "C",
+      "outdoor": "A",
+      "indoor": "B"
+    }
   },
   {
     "id": 26012,
@@ -2221,7 +5822,20 @@
     "school": "ヴァルキューレ",
     "role": "SPECIAL",
     "attack": "神秘",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "HG",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 5,
+    "club": "生活安全局",
+    "birthMonth": 10,
+    "heightCm": 161,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 26013,
@@ -2229,7 +5843,20 @@
     "school": "アリウス",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SMG",
+    "position": "ヒーラー",
+    "rarity": 1,
+    "exCost": 2,
+    "club": "アリウススクワッド",
+    "birthMonth": 1,
+    "heightCm": 158,
+    "age": 15,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   },
   {
     "id": 26014,
@@ -2237,7 +5864,20 @@
     "school": "ミレニアム",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "SR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 7,
+    "club": "Cleaning&Clearing",
+    "birthMonth": 2,
+    "heightCm": 170,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "A",
+      "indoor": "C"
+    }
   },
   {
     "id": 26015,
@@ -2245,7 +5885,20 @@
     "school": "トリニティ",
     "role": "SPECIAL",
     "attack": "振動",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "AR",
+    "position": "サポーター",
+    "rarity": 1,
+    "exCost": 2,
+    "club": "正義実現委員会",
+    "birthMonth": 11,
+    "heightCm": 163,
+    "age": 16,
+    "terrain": {
+      "street": "A",
+      "outdoor": "B",
+      "indoor": "C"
+    }
   },
   {
     "id": 26016,
@@ -2253,7 +5906,20 @@
     "school": "ゲヘナ",
     "role": "SPECIAL",
     "attack": "貫通",
-    "defense": "重装甲"
+    "defense": "重装甲",
+    "weapon": "AR",
+    "position": "アタッカー",
+    "rarity": 1,
+    "exCost": 4,
+    "club": "パンデモニウム・ソサエティー",
+    "birthMonth": 9,
+    "heightCm": 167,
+    "age": 16,
+    "terrain": {
+      "street": "B",
+      "outdoor": "A",
+      "indoor": "C"
+    }
   },
   {
     "id": 26017,
@@ -2261,6 +5927,19 @@
     "school": "レッドウィンター",
     "role": "SPECIAL",
     "attack": "爆発",
-    "defense": "特殊装甲"
+    "defense": "特殊装甲",
+    "weapon": "SG",
+    "position": "T.S",
+    "rarity": 1,
+    "exCost": 5,
+    "club": "183号特別クラス",
+    "birthMonth": 6,
+    "heightCm": 135,
+    "age": 12,
+    "terrain": {
+      "street": "B",
+      "outdoor": "B",
+      "indoor": "B"
+    }
   }
 ]
