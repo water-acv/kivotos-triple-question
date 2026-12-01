@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f7fa">
+  <meta name="description" content="YES・NOの質問で、ブルーアーカイブの生徒3人を当てる推理ゲーム。">
+  <title>トリプルクエスチョン</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="header-inner">
+      <div class="brand"><span class="mark" aria-hidden="true">?</span><div>
+        <p>ブルーアーカイブ 生徒当てゲーム</p>
+        <h1>トリプルクエスチョン</h1>
+      </div></div>
+      <button id="reset" class="reset" disabled>新しいゲーム</button>
+    </div>
+  </header>
+
+  <main>
+    <p id="load" role="status">生徒名簿を読み込み中…</p>
+    <div id="game" hidden>
+      <div class="brief">
+        <p>YES / NO の答えを手がかりに、秘密の生徒3人を当てよう。</p>
+        <dl class="stats">
+          <div><dt>質問</dt><dd id="question-count">0</dd></div>
+          <div><dt>ミス</dt><dd id="miss-count">0</dd></div>
+          <div><dt>解決</dt><dd id="solved-count">0 / 3</dd></div>
+        </dl>
+      </div>
+      <section id="result" class="result" aria-labelledby="result-title" hidden>
+        <div id="rank" class="rank"></div>
+        <div><h2 id="result-title">ゲームクリア！</h2><p id="result-summary"></p></div>
+      </section>
+      <div id="slots" class="slots" aria-label="お題の切り替え"></div>
+
+      <p id="feedback" class="feedback" role="status" aria-atomic="true"></p>
+      <div class="board">
+        <section class="panel questions" aria-labelledby="question-title">
+          <div class="panel-head"><h2 id="question-title">質問する</h2></div>
+          <form id="ask-form">
+            <label for="question">質問を選ぶ</label>
+            <div class="ask-row">
+              <select id="question" required></select>
+              <button type="submit" class="primary" id="ask" disabled>聞く</button>
+            </div>
+          </form>
+          <div class="history" tabindex="0" aria-label="質問履歴">
+            <table>
+              <caption>質問履歴</caption>
+              <thead><tr><th scope="col">質問</th><th scope="col">お題1</th><th scope="col">お題2</th><th scope="col">お題3</th></tr></thead>
+              <tbody id="history"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel roster" aria-labelledby="candidate-title">
+          <div class="panel-head"><h2 id="candidate-title">お題1の候補</h2><span id="candidate-count" class="count"></span></div>
+          <div class="roster-controls">
+            <label for="search">候補の名前</label>
+            <input id="search" type="search" placeholder="名前で検索">
+          </div>
+          <div id="candidates" class="candidates" role="group" aria-labelledby="candidate-title"></div>
+          <div class="guess-bar">
+            <p id="selection">候補を1人選んでください。</p>
+            <button type="button" class="primary guess" id="declare" disabled>これだと思う</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>非公式ファンゲーム · 生徒データと画像 <a href="https://schaledb.com/">Schale DB</a></footer>
+</body>
+</html>

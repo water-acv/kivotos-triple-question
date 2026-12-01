@@ -1,0 +1,2266 @@
+[
+  {
+    "id": 10000,
+    "name": "アル",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10001,
+    "name": "エイミ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10002,
+    "name": "ハルナ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10003,
+    "name": "ヒフミ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10004,
+    "name": "ヒナ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10005,
+    "name": "ホシノ",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10006,
+    "name": "イオリ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10007,
+    "name": "マキ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10008,
+    "name": "ネル",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10009,
+    "name": "イズミ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10010,
+    "name": "シロコ",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10011,
+    "name": "シュン",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10012,
+    "name": "スミレ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10013,
+    "name": "ツルギ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10014,
+    "name": "イズナ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10015,
+    "name": "アリス",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10016,
+    "name": "ミドリ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10017,
+    "name": "チェリノ",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10018,
+    "name": "ユズ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10019,
+    "name": "アズサ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10020,
+    "name": "コハル",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10021,
+    "name": "アズサ（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10022,
+    "name": "ヒナ（水着）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10023,
+    "name": "イオリ（水着）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10024,
+    "name": "シロコ（ライディング）",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10025,
+    "name": "シュン（幼女）",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10026,
+    "name": "ネル（バニーガール）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10027,
+    "name": "カリン（バニーガール）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10028,
+    "name": "アスナ（バニーガール）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10029,
+    "name": "ナツ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10030,
+    "name": "チナツ（温泉）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10031,
+    "name": "アル（正月）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10032,
+    "name": "ムツキ（正月）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10033,
+    "name": "ワカモ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10034,
+    "name": "ミモリ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10035,
+    "name": "ウイ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10036,
+    "name": "ヒナタ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10037,
+    "name": "マリナ",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10038,
+    "name": "ミヤコ",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10039,
+    "name": "ミユ",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10040,
+    "name": "ツクヨ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10041,
+    "name": "ミサキ",
+    "school": "アリウス",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10042,
+    "name": "アツコ",
+    "school": "アリウス",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10043,
+    "name": "ワカモ（水着）",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10044,
+    "name": "ノノミ（水着）",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10045,
+    "name": "ホシノ（水着）",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10046,
+    "name": "イズナ（水着）",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10047,
+    "name": "チセ（水着）",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10048,
+    "name": "サオリ",
+    "school": "アリウス",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10049,
+    "name": "カズサ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10050,
+    "name": "ココナ",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10051,
+    "name": "ウタハ（応援団）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10052,
+    "name": "ノア",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10053,
+    "name": "ユウカ（体操服）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10054,
+    "name": "マリー（体操服）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10055,
+    "name": "シグレ",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10056,
+    "name": "セリナ（クリスマス）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10057,
+    "name": "ハルナ（正月）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10058,
+    "name": "ミネ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10059,
+    "name": "ミカ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10060,
+    "name": "メグ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10061,
+    "name": "サクラコ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10062,
+    "name": "トキ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10063,
+    "name": "コユキ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10064,
+    "name": "カヨコ（正月）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10065,
+    "name": "カホ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10066,
+    "name": "アリス（メイド）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10067,
+    "name": "トキ（バニーガール）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10068,
+    "name": "レイサ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10069,
+    "name": "ルミ",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10070,
+    "name": "ミナ",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10071,
+    "name": "ミヤコ（水着）",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10072,
+    "name": "サキ（水着）",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10073,
+    "name": "ウイ（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10074,
+    "name": "ハナコ（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10075,
+    "name": "メル",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10076,
+    "name": "コトリ（応援団）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10077,
+    "name": "イチカ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10078,
+    "name": "カスミ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10079,
+    "name": "御坂美琴",
+    "school": "常盤台中学",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10080,
+    "name": "食蜂操祈",
+    "school": "常盤台中学",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10081,
+    "name": "ユカリ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10082,
+    "name": "レンゲ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10083,
+    "name": "キキョウ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10084,
+    "name": "コタマ（キャンプ）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10085,
+    "name": "ハレ（キャンプ）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10086,
+    "name": "ヒナ（ドレス）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10087,
+    "name": "アコ（ドレス）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10088,
+    "name": "カヨコ（ドレス）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10089,
+    "name": "アル（ドレス）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10090,
+    "name": "ウミカ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10091,
+    "name": "カズサ（バンド）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10092,
+    "name": "ヨシミ（バンド）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10093,
+    "name": "キララ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10094,
+    "name": "モモイ（メイド）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10095,
+    "name": "ミドリ（メイド）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10096,
+    "name": "カンナ（水着）",
+    "school": "ヴァルキューレ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10097,
+    "name": "モエ（水着）",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10098,
+    "name": "ホシノ（臨戦）・防御型",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10099,
+    "name": "ホシノ（臨戦）・攻撃型",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10100,
+    "name": "シロコ＊テラー",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10101,
+    "name": "サオリ（水着）",
+    "school": "アリウス",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10102,
+    "name": "ヒヨリ（水着）",
+    "school": "アリウス",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10103,
+    "name": "マリナ（チーパオ）",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10104,
+    "name": "レイジョ",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10105,
+    "name": "マリー（アイドル）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10106,
+    "name": "サクラコ（アイドル）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10107,
+    "name": "チアキ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10108,
+    "name": "ユウカ（パジャマ）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10109,
+    "name": "ノア（パジャマ）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10110,
+    "name": "セイア",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10111,
+    "name": "ネル（制服）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10112,
+    "name": "アスナ（制服）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10113,
+    "name": "セナ（私服）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10114,
+    "name": "ジュリ（アルバイト）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10115,
+    "name": "レイ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10116,
+    "name": "サオリ（ドレス）",
+    "school": "アリウス",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10117,
+    "name": "ヒカリ",
+    "school": "ハイランダー",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10118,
+    "name": "ノゾミ",
+    "school": "ハイランダー",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10119,
+    "name": "ナグサ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10120,
+    "name": "ナツ（バンド）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10121,
+    "name": "ユカリ（水着）",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10122,
+    "name": "ミカ（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10123,
+    "name": "セイア（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10124,
+    "name": "ハスミ（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10125,
+    "name": "エリ",
+    "school": "ワイルドハント",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10126,
+    "name": "カノエ",
+    "school": "ワイルドハント",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10127,
+    "name": "ミヨ",
+    "school": "ワイルドハント",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10128,
+    "name": "フユ",
+    "school": "ワイルドハント",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10129,
+    "name": "スズミ（マジカル）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10130,
+    "name": "スバル",
+    "school": "アリウス",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10131,
+    "name": "タカネ",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10132,
+    "name": "ツクヨ（ドレス）",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10133,
+    "name": "リオ（臨戦）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10134,
+    "name": "アリス（臨戦）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10135,
+    "name": "ケイ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10136,
+    "name": "エイミ（臨戦）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10137,
+    "name": "コノカ",
+    "school": "ヴァルキューレ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10138,
+    "name": "レナ",
+    "school": "ワイルドハント",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10139,
+    "name": "ニコ",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10140,
+    "name": "クルミ",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10141,
+    "name": "ハルカ（ドレス）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10142,
+    "name": "ナグサ（水着）",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10143,
+    "name": "シュン（水着）・通常形態",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10144,
+    "name": "シュン（水着）・幼い形態",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10145,
+    "name": "キサキ（水着）",
+    "school": "山海経",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10146,
+    "name": "マコト（水着）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 10147,
+    "name": "サツキ（水着）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 10148,
+    "name": "イロハ（水着）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10149,
+    "name": "ココロ",
+    "school": "オデュッセイア",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10150,
+    "name": "コトネ",
+    "school": "オデュッセイア",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10151,
+    "name": "アンナ",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 10152,
+    "name": "ツムギ",
+    "school": "ワイルドハント",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10153,
+    "name": "ヒフミ（レーシング）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 10154,
+    "name": "マナミ",
+    "school": "ワイルドハント",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 13000,
+    "name": "アカネ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 13001,
+    "name": "チセ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 13002,
+    "name": "アカリ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 13003,
+    "name": "ハスミ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 13004,
+    "name": "ノノミ",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 13005,
+    "name": "カヨコ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 13006,
+    "name": "ムツキ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 13007,
+    "name": "ジュンコ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 13008,
+    "name": "セリカ",
+    "school": "アビドス",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 13009,
+    "name": "ツバキ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 13010,
+    "name": "ユウカ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 13011,
+    "name": "モモイ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 13012,
+    "name": "キリノ",
+    "school": "ヴァルキューレ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 13013,
+    "name": "モミジ",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 13014,
+    "name": "レンゲ（水着）",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 16000,
+    "name": "ハルカ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16001,
+    "name": "アスナ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16002,
+    "name": "コトリ",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16003,
+    "name": "スズミ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 16004,
+    "name": "フィーナ",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16005,
+    "name": "ツルギ（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 16006,
+    "name": "イズミ（水着）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16007,
+    "name": "トモエ",
+    "school": "レッドウィンター",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 16008,
+    "name": "フブキ",
+    "school": "ヴァルキューレ",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 16009,
+    "name": "ミチル",
+    "school": "百鬼夜行",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16010,
+    "name": "ヒビキ（応援団）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16011,
+    "name": "ハスミ（体操服）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 16012,
+    "name": "ジュンコ（正月）",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 16013,
+    "name": "コハル（水着）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 16014,
+    "name": "イブキ",
+    "school": "ゲヘナ",
+    "role": "STRIKER",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 16015,
+    "name": "アイリ（バンド）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 16016,
+    "name": "ミネ（アイドル）",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 16017,
+    "name": "アオバ",
+    "school": "ハイランダー",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16018,
+    "name": "ラブ",
+    "school": "トリニティ",
+    "role": "STRIKER",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 16019,
+    "name": "トキ（臨戦）",
+    "school": "ミレニアム",
+    "role": "STRIKER",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 16020,
+    "name": "オトギ",
+    "school": "SRT",
+    "role": "STRIKER",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20000,
+    "name": "ヒビキ",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20001,
+    "name": "カリン",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20002,
+    "name": "サヤ",
+    "school": "山海経",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20003,
+    "name": "マシロ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20004,
+    "name": "マシロ（水着）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20005,
+    "name": "ヒフミ（水着）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20006,
+    "name": "サヤ（私服）",
+    "school": "山海経",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20007,
+    "name": "初音ミク",
+    "school": "その他",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20008,
+    "name": "アコ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20009,
+    "name": "チェリノ（温泉）",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20010,
+    "name": "ノドカ（温泉）",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20011,
+    "name": "セリカ（正月）",
+    "school": "アビドス",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20012,
+    "name": "セナ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20013,
+    "name": "チヒロ",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20014,
+    "name": "サキ",
+    "school": "SRT",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20015,
+    "name": "カエデ",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20016,
+    "name": "イロハ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20017,
+    "name": "ヒヨリ",
+    "school": "アリウス",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20018,
+    "name": "モエ",
+    "school": "SRT",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20019,
+    "name": "アカネ（バニーガール）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20020,
+    "name": "ヒマリ",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20021,
+    "name": "ハナエ（クリスマス）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20022,
+    "name": "フウカ（正月）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20023,
+    "name": "カンナ",
+    "school": "ヴァルキューレ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20024,
+    "name": "ナギサ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20025,
+    "name": "ハルカ（正月）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20026,
+    "name": "ミノリ",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20027,
+    "name": "シロコ（水着）",
+    "school": "アビドス",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20028,
+    "name": "ヒナタ（水着）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20029,
+    "name": "ミモリ（水着）",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20030,
+    "name": "ハルナ（体操服）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20031,
+    "name": "シグレ（温泉）",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20032,
+    "name": "エイミ（水着）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20033,
+    "name": "マコト",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20034,
+    "name": "アカリ（正月）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20035,
+    "name": "ツバキ（ガイド）",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20036,
+    "name": "セリカ（水着）",
+    "school": "アビドス",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20037,
+    "name": "フブキ（水着）",
+    "school": "ヴァルキューレ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20038,
+    "name": "トモエ（チーパオ）",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20039,
+    "name": "キサキ",
+    "school": "山海経",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 20040,
+    "name": "サツキ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20041,
+    "name": "リオ",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 20042,
+    "name": "マキ（キャンプ）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20043,
+    "name": "イズミ（正月）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20044,
+    "name": "スミレ（アルバイト）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20045,
+    "name": "フィーナ（ガイド）",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20046,
+    "name": "ニヤ",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20047,
+    "name": "キキョウ（水着）",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20048,
+    "name": "ナギサ（水着）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 20049,
+    "name": "ミサキ（水着）",
+    "school": "アリウス",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20050,
+    "name": "リツ",
+    "school": "ワイルドハント",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20051,
+    "name": "レイサ（マジカル）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20052,
+    "name": "ヤクモ",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20053,
+    "name": "ミチル（ドレス）",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20054,
+    "name": "ヒマリ（臨戦）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 20055,
+    "name": "ユズ（臨戦）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20056,
+    "name": "コユキ（パジャマ）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20057,
+    "name": "アカネ（制服）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20058,
+    "name": "エリカ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20059,
+    "name": "ムツキ（ドレス）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 20060,
+    "name": "イブキ（水着）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20061,
+    "name": "カスミ（水着）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20062,
+    "name": "エリナ",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "軽装備"
+  },
+  {
+    "id": 20063,
+    "name": "アズサ（レーシング）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 20064,
+    "name": "ウララ",
+    "school": "ワイルドハント",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 23000,
+    "name": "アイリ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 23001,
+    "name": "フウカ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 23002,
+    "name": "ハナエ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 23003,
+    "name": "ハレ",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 23004,
+    "name": "ウタハ",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 23005,
+    "name": "アヤネ",
+    "school": "アビドス",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 23006,
+    "name": "シズコ",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 23007,
+    "name": "ハナコ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 23008,
+    "name": "マリー",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 26000,
+    "name": "チナツ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 26001,
+    "name": "コタマ",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 26002,
+    "name": "ジュリ",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 26003,
+    "name": "セリナ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "軽装備"
+  },
+  {
+    "id": 26004,
+    "name": "シミコ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 26005,
+    "name": "ヨシミ",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 26006,
+    "name": "ノドカ",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 26007,
+    "name": "アヤネ（水着）",
+    "school": "アビドス",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "軽装備"
+  },
+  {
+    "id": 26008,
+    "name": "シズコ（水着）",
+    "school": "百鬼夜行",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 26009,
+    "name": "ユズ（メイド）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "弾力装甲"
+  },
+  {
+    "id": 26010,
+    "name": "ミユ（水着）",
+    "school": "SRT",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "軽装備"
+  },
+  {
+    "id": 26011,
+    "name": "佐天涙子",
+    "school": "柵川中学",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 26012,
+    "name": "キリノ（水着）",
+    "school": "ヴァルキューレ",
+    "role": "SPECIAL",
+    "attack": "神秘",
+    "defense": "重装甲"
+  },
+  {
+    "id": 26013,
+    "name": "アツコ（水着）",
+    "school": "アリウス",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 26014,
+    "name": "カリン（制服）",
+    "school": "ミレニアム",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "重装甲"
+  },
+  {
+    "id": 26015,
+    "name": "イチカ（水着）",
+    "school": "トリニティ",
+    "role": "SPECIAL",
+    "attack": "振動",
+    "defense": "特殊装甲"
+  },
+  {
+    "id": 26016,
+    "name": "チアキ（水着）",
+    "school": "ゲヘナ",
+    "role": "SPECIAL",
+    "attack": "貫通",
+    "defense": "重装甲"
+  },
+  {
+    "id": 26017,
+    "name": "ラナ",
+    "school": "レッドウィンター",
+    "role": "SPECIAL",
+    "attack": "爆発",
+    "defense": "特殊装甲"
+  }
+]
